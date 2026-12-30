@@ -6,7 +6,7 @@
         [
             { key: (task_domain ~ 'field.status') | trans, value: marker(task.done ? 'success' : 'info', (task_domain ~ 'status.' ~ task.status.value) | trans, { compact: true }), html: true },
         ]
-        |merge(task.authorName ? [{ key: (task_domain ~ 'field.author') | trans, value: task.authorName }] : [])
+        |merge(task.authorLabel ? [{ key: (task_domain ~ 'field.author') | trans, value: task.authorLabel }] : [])
         |merge(task.dateCreated ? [{ key: (task_domain ~ 'field.created') | trans, value: date_display(task.dateCreated, 'date'), html: true }] : [])
         |merge(task.dateUpdated ? [{ key: (task_domain ~ 'field.updated') | trans, value: date_display(task.dateUpdated, 'date'), html: true }] : [])
         |merge(task.dateClosed ? [{ key: (task_domain ~ 'field.closed') | trans, value: date_display(task.dateClosed, 'date'), html: true }] : []),

@@ -26,7 +26,7 @@ final readonly class TaskListService
                 'id' => $task->getId()->toRfc4122(),
                 'title' => (string) $task->getTitle(),
                 'status' => $task->getStatus()->value,
-                'author' => $task->getAuthorName(),
+                'author' => $task->getAuthorLabel(),
                 'date' => $task->getDateTouched()?->format(DATE_ATOM),
             ];
         }
