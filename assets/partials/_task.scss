@@ -1,0 +1,7 @@
+// What `task.html.twig` draws with, for the stylesheet of a page including it.
+@use '@wexample/symfony-design-system/css/shapes/block';
+@use '@wexample/symfony-design-system/css/shapes/content';
+@use '@wexample/symfony-design-system/components/properties/properties';
+// What the body may hold: a table, an alert.
+@use '@wexample/symfony-design-system/components/data-table/data-table';
+@use '@wexample/symfony-design-system/components/message/message';

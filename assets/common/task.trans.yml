@@ -1,0 +1,25 @@
+en:
+  status:
+    open: 'Open'
+    done: 'Done'
+  field:
+    status: 'Status'
+    author: 'Written by'
+    created: 'Created'
+    updated: 'Updated'
+    closed: 'Closed'
+  body:
+    empty: 'Nothing more is written on this task.'
+
+fr:
+  status:
+    open: 'À faire'
+    done: 'Terminée'
+  field:
+    status: 'État'
+    author: 'Écrite par'
+    created: 'Créée'
+    updated: 'Mise à jour'
+    closed: 'Terminée le'
+  body:
+    empty: 'Rien de plus n’est écrit sur cette tâche.'

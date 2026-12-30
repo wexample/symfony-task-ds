@@ -1,0 +1,23 @@
+{#- One task read whole: where it stands, then what it says. Its title is the
+    page's to write. Takes `task`. -#}
+{%- set task_domain = 'WexampleSymfonyTaskDsBundle.common.task::' -%}
+<section class="block block--padded">
+    {{ properties(
+        [
+            { key: (task_domain ~ 'field.status') | trans, value: marker(task.done ? 'success' : 'info', (task_domain ~ 'status.' ~ task.status.value) | trans, { compact: true }), html: true },
+        ]
+        |merge(task.authorName ? [{ key: (task_domain ~ 'field.author') | trans, value: task.authorName }] : [])
+        |merge(task.dateCreated ? [{ key: (task_domain ~ 'field.created') | trans, value: date_display(task.dateCreated, 'date'), html: true }] : [])
+        |merge(task.dateUpdated ? [{ key: (task_domain ~ 'field.updated') | trans, value: date_display(task.dateUpdated, 'date'), html: true }] : [])
+        |merge(task.dateClosed ? [{ key: (task_domain ~ 'field.closed') | trans, value: date_display(task.dateClosed, 'date'), html: true }] : []),
+        { columns: true }
+    ) }}
+</section>
+
+{%- if task.body -%}
+    <div class="content">
+        {{ task.body | markdown_ds }}
+    </div>
+{%- else -%}
+    <p class="text-empty">{{ (task_domain ~ 'body.empty') | trans }}</p>
+{%- endif -%}

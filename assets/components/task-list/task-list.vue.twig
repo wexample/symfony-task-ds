@@ -1,0 +1,32 @@
+{%- extends '@WexampleSymfonyDesignSystemBundle/components/_abstract/vue/vue.vue.twig' -%}
+
+{%- block vue_require -%}
+    {{ parent() }}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/data-table') -}}
+{%- endblock -%}
+
+{%- block vue_config -%}
+    {{ parent() }}
+    {{- trans_js(render_pass, 'WexampleSymfonyTaskDsBundle.components.task-list.task-list::*') -}}
+{%- endblock -%}
+
+{%- block vue_body -%}
+    <data-table
+            :rows="rows"
+            :columns="columns"
+            :row-link="rowLink"
+            :app="app"
+            :row-key="(row) => row.id"
+            :show-header="true"
+            :show-count="true"
+            :searchable="true"
+            :search-placeholder="word('search')"
+            :filters="filters"
+            v-model:filter-values="filterValues"
+            :filter-rows="true"
+            :sort-rows="true"
+            :page-size="50"
+            pagination-position="both"
+            :empty-label="word('empty')"
+    ></data-table>
+{%- endblock -%}

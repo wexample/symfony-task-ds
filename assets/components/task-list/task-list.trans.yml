@@ -1,0 +1,23 @@
+en:
+  column:
+    title: 'Task'
+    status: 'Status'
+    author: 'Written by'
+    date: 'Last change'
+  status:
+    open: 'Open'
+    done: 'Done'
+  search: 'Search a task'
+  empty: 'No task.'
+
+fr:
+  column:
+    title: 'Tâche'
+    status: 'État'
+    author: 'Écrite par'
+    date: 'Dernier changement'
+  status:
+    open: 'À faire'
+    done: 'Terminée'
+  search: 'Chercher une tâche'
+  empty: 'Aucune tâche.'
