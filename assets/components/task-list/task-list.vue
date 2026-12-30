@@ -58,7 +58,9 @@ export default {
       return [
         { key: 'title', label: this.word('column.title'), sortable: true },
         { key: 'status', label: this.word('column.status'), cell: 'status', className: 'table--cell--fit' },
-        { key: 'author', label: this.word('column.author'), secondary: true, className: 'table--cell--nowrap' },
+        // A signature may run on — « agent:main, for the agent of … » —: held to
+        // a line, the title is what the list is read by.
+        { key: 'author', label: this.word('column.author'), secondary: true, cell: 'clamp', lines: 1, width: 'm' },
         { key: 'date', label: this.word('column.date'), cell: 'date', dateFormat: 'date', sortable: true, className: 'table--cell--fit' }
       ];
     },
