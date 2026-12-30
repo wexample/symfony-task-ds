@@ -1,0 +1,7 @@
+{%- extends '@WexampleSymfonyLoaderBundle/bases/form.html.twig' -%}
+
+{% block form_body %}
+    {{ form_row(form.title) }}
+    {{ form_row(form.body) }}
+    {{ form_actions(form) }}
+{% endblock %}

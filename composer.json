@@ -18,6 +18,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=66.0.0",
+    "wexample/symfony-forms": ">=26.0.0",
     "wexample/symfony-helpers": ">=21.0.0",
     "wexample/symfony-loader": ">=40.0.0",
     "wexample/symfony-task": ">=1.0.1"

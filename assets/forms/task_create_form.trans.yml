@@ -1,0 +1,21 @@
+en:
+  field:
+    title:
+      label: 'Title'
+    body:
+      label: 'Details'
+  action:
+    submit: 'Create'
+  success:
+    message: 'Task created.'
+
+fr:
+  field:
+    title:
+      label: 'Titre'
+    body:
+      label: 'Détails'
+  action:
+    submit: 'Créer'
+  success:
+    message: 'Tâche créée.'
