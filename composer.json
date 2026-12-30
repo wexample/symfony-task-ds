@@ -1,0 +1,11 @@
+{
+  "name": "wexample/symfony-task-ds",
+  "version": "1.0.0",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Wexample\\SymfonyTaskDs\\": "src/"
+    }
+  }
+}
