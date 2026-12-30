@@ -32,7 +32,7 @@ class TaskCreateFormProcessor extends AbstractFormProcessor
 
     public function onValid(FormInterface $form): void
     {
-        $task = $this->tasks->createNewTask($project, $form->get(TaskCreateForm::FIELD_TITLE)->getData());
+        $task = $this->tasks->createNewTask($form->get(TaskCreateForm::FIELD_TITLE)->getData(), $project);
         // …
         $this->setNotification('@form::success.message');
     }
