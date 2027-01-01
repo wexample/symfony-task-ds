@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-task-ds",
   "description": "Design-system screens for symfony-task: the tasks of a subject as a list to search and narrow, and one of them read whole",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -20,7 +20,7 @@
     "wexample/symfony-design-system": ">=67.0.0",
     "wexample/symfony-forms": ">=26.0.0",
     "wexample/symfony-helpers": ">=21.0.0",
-    "wexample/symfony-loader": ">=40.0.0",
+    "wexample/symfony-loader": ">=42.0.0",
     "wexample/symfony-task": ">=2.0.0"
   },
   "repositories": [

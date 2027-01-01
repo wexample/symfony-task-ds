@@ -1,6 +1,6 @@
 # symfony-task-ds
 
-Version: 2.0.1
+Version: 2.0.2
 
 Design-system screens for symfony-task: the tasks of a subject as a list to search and narrow, and one of them read whole
 
